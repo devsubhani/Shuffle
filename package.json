@@ -1,6 +1,6 @@
 {
   "name": "shufflejs",
-  "version": "5.1.2",
+  "version": "5.2.0",
   "description": "Categorize, sort, and filter a responsive grid of items",
   "keywords": [
     "gallery",
@@ -22,7 +22,7 @@
     "compile": "gulp scripts",
     "css": "gulp css",
     "gulp": "gulp",
-    "build": "npm run gulp && npm run css",
+    "build": "node init && npm run gulp && npm run css",
     "serve": "gulp jekyll",
     "test": "eslint src && gulp test",
     "watch": "gulp watch"
