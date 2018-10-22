@@ -22,7 +22,7 @@
     "compile": "gulp scripts",
     "css": "gulp css",
     "gulp": "gulp",
-    "build": "npm run gulp && npm run css",
+    "build": "node init && npm run gulp && npm run css",
     "serve": "gulp jekyll",
     "test": "eslint src && gulp test",
     "watch": "gulp watch"
@@ -57,7 +57,7 @@
     "chai": "^4.0.1",
     "chai-dom": "^1.7.0",
     "core-js": "^2.5.3",
-    "cssnano": "^4.0.5",
+    "cssnano": "^4.1.7",
     "eslint": "^4.11.0",
     "gulp": "^4.0.0",
     "gulp-mocha-phantomjs": "^0.12.2",
